@@ -1,4 +1,3 @@
-
 # bohrium2api-server
 
 把「玻尔·科学空间」（Bohrium SciX）桌面端的模型直接暴露成 OpenAI 兼容 HTTP API。单文件 Node.js 服务，零 npm 依赖，可部署在任意能访问 `www.bohrium.com` 的 Linux / Windows / 容器服务器上。
