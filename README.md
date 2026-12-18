@@ -7,6 +7,7 @@
 
 ## 为什么原插件不能上服务器
 
+原插件的链路是：
 
 ```
 插件 -> 本机网关 127.0.0.1:60380 -> 云端 sigma-search
@@ -235,10 +236,6 @@ sudo systemctl enable --now bohrium2api
 - `Dockerfile`、`docker-compose.yml`、`.env.example`
 - `bohrium2api.service` — systemd 单元
 
-## 社区
-
-
 ## License
 
 MIT
-
