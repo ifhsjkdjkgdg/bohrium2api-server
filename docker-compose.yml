@@ -1,0 +1,10 @@
+services:
+  bohrium2api:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${BOHR_HOST_BIND:-0.0.0.0}:${BOHR_HOST_PORT:-8787}:8787"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data:ro

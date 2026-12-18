@@ -1,0 +1,14 @@
+{
+  "name": "bohrium2api-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone OpenAI-compatible proxy for Bohrium SciX models",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

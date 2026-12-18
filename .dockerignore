@@ -1,0 +1,7 @@
+.git
+.env
+.env.*
+data
+*.cookies
+node_modules
+*.log

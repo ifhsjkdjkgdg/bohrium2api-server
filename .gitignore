@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+data/
+.cookies
+*.cookies
+bohr_api_key*
+bohr_*.json
+node_modules/
+*.log
